@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Coda rig viewer</title>
+<style>html,body{margin:0;background:#eae3d2}canvas{display:block}</style></head>
+<body><canvas id="c" width="1600" height="900"></canvas>
+<script type="module">
+// Usage: rigview.html?scale=3  — draws the girl and Neko in every pose, frozen.
+import { loadArt, ART } from '../src/art.js';
+import { drawGirl, drawNekoArt } from '../src/girl.js';
+const q = new URLSearchParams(location.search), Z = +(q.get('scale') || 3), t = +(q.get('t') || 0.3);
+await loadArt();
+const ctx = document.getElementById('c').getContext('2d');
+ctx.fillStyle = '#eae3d2'; ctx.fillRect(0, 0, 1600, 900);
+const base = (o) => ({ x: 0, y: 0, vx: 0, vy: 0, face: 1, grounded: true, state: 'normal', runPh: 0, squash: 0, lean: 0, coat: { a: 0 }, sustaining: false, blink: 0, anim: 1, pose: null, ...o });
+const girls = [
+  ['idle', base({})],
+  ['run 0', base({ vx: 290, runPh: 0, lean: 0.1, coat: { a: 0.55 } })],
+  ['run 1.6', base({ vx: 290, runPh: 1.6, lean: 0.1, coat: { a: 0.55 } })],
+  ['run 3.1', base({ vx: 290, runPh: 3.1, lean: 0.1, coat: { a: 0.55 } })],
+  ['jump', base({ grounded: false, vy: -500, coat: { a: -0.2 } })],
+  ['fall', base({ grounded: false, vy: 500, coat: { a: 0.5 } })],
+  ['sustain', base({ grounded: false, vy: 90, sustaining: true, coat: { a: 1.2 } })],
+  ['dash', base({ grounded: false, state: 'dash', lean: 0.38, coat: { a: 1.4 } })],
+  ['rail', base({ state: 'rail', lean: 0.1, coat: { a: 0.9 } })],
+  ['sit', base({ pose: 'sit', playing: true })],
+];
+ctx.font = '14px monospace'; ctx.fillStyle = '#17151b';
+girls.forEach(([name, p], i) => {
+  const cx = 90 + (i % 5) * 310, cy = 380 + Math.floor(i / 5) * 420;
+  ctx.fillText(name, cx - 60, cy - 300);
+  ctx.strokeStyle = 'rgba(0,0,0,0.2)'; ctx.beginPath(); ctx.moveTo(cx - 120, cy); ctx.lineTo(cx + 120, cy); ctx.stroke();
+  ctx.save(); ctx.translate(cx, cy); ctx.scale(Z, Z); p.x = 0; p.y = 0; drawGirl(ctx, p); ctx.restore();
+});
+// Neko poses along the right
+const neko = (o) => ({ x: 0, y: 0, face: 1, visible: true, alpha: 1, mode: 'body', pose: 'sit', lookBack: false, t: 0.5, ph: 0, blink: 0, tilt: 0, ...o });
+const cats = [['sit', neko({})], ['look', neko({ lookBack: true })], ['walk', neko({ pose: 'walk', ph: 0.8 })], ['run', neko({ pose: 'run', ph: 1.2 })], ['hop', neko({ pose: 'hop', tilt: -0.2 })], ['eyes', neko({ mode: 'eyes' })]];
+cats.forEach(([name, n], i) => {
+  const cx = 1500, cy = 120 + i * 140;
+  ctx.fillStyle = '#17151b'; ctx.fillText(name, cx - 90, cy - 60);
+  ctx.strokeStyle = 'rgba(0,0,0,0.2)'; ctx.beginPath(); ctx.moveTo(cx - 80, cy); ctx.lineTo(cx + 80, cy); ctx.stroke();
+  ctx.save(); ctx.translate(cx, cy); ctx.scale(Z, Z); drawNekoArt(ctx, n, 0.5); ctx.restore();
+});
+document.title = 'ready';
+</script></body></html>

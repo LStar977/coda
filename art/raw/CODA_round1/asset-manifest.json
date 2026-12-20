@@ -1,0 +1,337 @@
+{
+  "count": 21,
+  "generation_method": "built-in image_gen",
+  "character_revision": "Pretty young adult woman with wavy dark hair, a flowing black dress, white collar and cuffs, stockings and Mary Jane shoes.",
+  "assets": [
+    {
+      "filename": "key_art.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 2677325,
+      "sha256": "abfe97cab58ba5b92daa60ea5b34c4b2856f4860b542b3340ebd21971c06c4ba",
+      "transparent_expected": false,
+      "fully_opaque": true
+    },
+    {
+      "filename": "logo.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1979018,
+      "sha256": "29e17e2b86a76d843fff20b0e238a27dd5dc9b4f78586958ed8f90d56b4fa05a",
+      "transparent_expected": true,
+      "fully_transparent_percent": 75.44,
+      "alpha_min": 0,
+      "alpha_max": 254
+    },
+    {
+      "filename": "pianist_ref.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 2318771,
+      "sha256": "80e394fd5bcb6ffbc6e0828082cb35305ed41d306f5258bf9b74effa5183bbfb",
+      "transparent_expected": true,
+      "fully_transparent_percent": 60.988,
+      "alpha_min": 0,
+      "alpha_max": 254
+    },
+    {
+      "filename": "pianist_parts.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 2091510,
+      "sha256": "f58de82c4b030b462bc5fff5405b0901083fa3cf34bb27eeb69210ab9aebb96e",
+      "transparent_expected": true,
+      "fully_transparent_percent": 69.625,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "separate_components_at_alpha_16_area_100": 20
+    },
+    {
+      "filename": "neko_ref.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1875450,
+      "sha256": "47a0ebfb00e1dc1777e0daf88acb22ff69fc7ee2489051649764794ede39ba9f",
+      "transparent_expected": true,
+      "fully_transparent_percent": 77.403,
+      "alpha_min": 0,
+      "alpha_max": 254
+    },
+    {
+      "filename": "neko_parts.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1907293,
+      "sha256": "32f16879ec7225ac06d13a940a9edc478fdaac48d8f97e6b129015b48bc682d1",
+      "transparent_expected": true,
+      "fully_transparent_percent": 75.83,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "separate_components_at_alpha_16_area_100": 19
+    },
+    {
+      "filename": "silence.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 2794700,
+      "sha256": "e5ca25d8c729a30945c4a836eb9b359846b064e489d2147ca6e6c02b992e6fed",
+      "transparent_expected": true,
+      "fully_transparent_percent": 38.881,
+      "alpha_min": 0,
+      "alpha_max": 254
+    },
+    {
+      "filename": "dissonance.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1870581,
+      "sha256": "bdb171e3424d67575b920def2d8816e6e5c936f1851e0cd7330288b5ae108afe",
+      "transparent_expected": true,
+      "fully_transparent_percent": 78.246,
+      "alpha_min": 0,
+      "alpha_max": 254
+    },
+    {
+      "filename": "objects_platforms.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 2189536,
+      "sha256": "799d12afd3d328e95846ae17263e1ad8dec2e05d514657b1e872afad309dffd8",
+      "transparent_expected": true,
+      "fully_transparent_percent": 62.648,
+      "alpha_min": 0,
+      "alpha_max": 254
+    },
+    {
+      "filename": "objects_pickups.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1984605,
+      "sha256": "c8994185e386d3ec7e03aaee4e1aef1654b0ec7ecdbd7853e49a8f71378e46fb",
+      "transparent_expected": true,
+      "fully_transparent_percent": 73.237,
+      "alpha_min": 0,
+      "alpha_max": 254
+    },
+    {
+      "filename": "apartment_props.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 2619671,
+      "sha256": "8614a2330be47ccd03bbeb263abc9fdc5cc8a03f2656e9945c34d8fc89df74ab",
+      "transparent_expected": true,
+      "fully_transparent_percent": 53.167,
+      "alpha_min": 0,
+      "alpha_max": 254
+    },
+    {
+      "filename": "grand_piano.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1978614,
+      "sha256": "ca05deb883dc449c1b765f39e2bfe0c37edfa32439e4132b921dd1a3a9d10f3b",
+      "transparent_expected": true,
+      "fully_transparent_percent": 71.845,
+      "alpha_min": 0,
+      "alpha_max": 254
+    },
+    {
+      "filename": "bg_apartment.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 3094617,
+      "sha256": "b7f58c60c36137129b1d71a74a56df1557315d529d783557a53e6abc99b65a37",
+      "transparent_expected": false,
+      "fully_opaque": true
+    },
+    {
+      "filename": "bg_dream_sky.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 2598009,
+      "sha256": "bc2dc29694a02bc2ae5208af087af5fb8e0d5784914a424592556658e343f71a",
+      "transparent_expected": false,
+      "fully_opaque": true
+    },
+    {
+      "filename": "bg_dream_mid.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 2246200,
+      "sha256": "f9dc12bba1005b4f823c382ac9b8b3b375f2cc2a40e663bc96b53c63d4518197",
+      "transparent_expected": true,
+      "fully_transparent_percent": 58.93,
+      "alpha_min": 0,
+      "alpha_max": 254
+    },
+    {
+      "filename": "bg_dream_fg.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1214748,
+      "sha256": "5847a84b1fa8ad7514467382f0e7ded396d106d4297b22926483c018bf029786",
+      "transparent_expected": true,
+      "fully_transparent_percent": 86.475,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "central_two_thirds_transparent_percent": 99.978
+    },
+    {
+      "filename": "bg_hallway.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 3547061,
+      "sha256": "3aa31b1e189620998258ac31a18536be317fad7917acfbd6d5d06e04be120046",
+      "transparent_expected": false,
+      "fully_opaque": true
+    },
+    {
+      "filename": "memory_1.png",
+      "width": 1254,
+      "height": 1254,
+      "requested_size": [
+        1024,
+        1024
+      ],
+      "matches_requested_size": false,
+      "bytes": 3138441,
+      "sha256": "eb12a5e3916ebc6e0fd2a7625ca974b16c1e3b172b4b7daab66666615213bc76",
+      "transparent_expected": false,
+      "fully_opaque": true
+    },
+    {
+      "filename": "memory_2.png",
+      "width": 1254,
+      "height": 1254,
+      "requested_size": [
+        1024,
+        1024
+      ],
+      "matches_requested_size": false,
+      "bytes": 3416196,
+      "sha256": "3ad8b5f47dcafcb7f7a11a5344745b352e9012decba9c0534058838399cf97b2",
+      "transparent_expected": false,
+      "fully_opaque": true
+    },
+    {
+      "filename": "memory_3.png",
+      "width": 1254,
+      "height": 1254,
+      "requested_size": [
+        1024,
+        1024
+      ],
+      "matches_requested_size": false,
+      "bytes": 3306343,
+      "sha256": "85c4e9fa36af97d8a9264e18d25a14cab830ecda972b1b6ca6853957d21c5f77",
+      "transparent_expected": false,
+      "fully_opaque": true
+    },
+    {
+      "filename": "memory_4.png",
+      "width": 1254,
+      "height": 1254,
+      "requested_size": [
+        1024,
+        1024
+      ],
+      "matches_requested_size": false,
+      "bytes": 3455364,
+      "sha256": "a33b96e3266dfe347d542e2baddd52770c48e7cf71963f5dc653defcd7885686",
+      "transparent_expected": false,
+      "fully_opaque": true
+    }
+  ],
+  "notes": [
+    "PNG integrity, dimensions and required alpha transparency verified.",
+    "All 17 landscape images are 1536 x 1024. The four square memories are native 1254 x 1254, rather than the requested 1024 x 1024. Originals are preserved.",
+    "The pianist parts sheet contains 20 separate main components, including a separate skirt. The cat parts sheet contains 19.",
+    "Animation rigging, cropping, pivots and parallax tiling require integration and verification in the target game.",
+    "The foreground central two-thirds band is 99.978 percent fully transparent, with a few feathered edge pixels."
+  ]
+}

@@ -1,0 +1,56 @@
+CODA pianist_parts_v2.png
+Generation method: built-in image_gen
+Reference images: coda-round1/pianist_ref.png (character) and coda-round1/key_art.png (style).
+
+INITIAL GENERATION PROMPT
+Use case: stylized-concept. Create one production cutout animation asset, pianist_parts_v2.png, on a 1536x1024 landscape canvas. Input 1 is the exact female character reference: use its FIRST, standing RIGHT-facing profile. Input 2 is only the charcoal-and-ink style reference. This new sheet corrects the earlier problem of mismatched scales and front-facing pieces.
+
+Hand-drawn charcoal and ink illustration for a melancholic storybook video game. Expressive black ink linework, soft smudged charcoal shading, fine cross-hatching, subtle paper-grain texture inside the shapes. Almost monochrome: ink black, charcoal greys and bone white. The only saturated colour allowed is moon yellow (#F2C14E), and only on the small bell. Flat, even lighting from the upper left, no cast shadows. Fully transparent background (PNG with alpha), with no paper texture outside the drawn shapes. If transparency is impossible, use one flat solid magenta (#FF00FF) background instead, and keep magenta out of the drawing. No text, letters, numbers, labels, arrows, guide lines or watermark.
+
+Cut-out animation part sheet for the same young woman as the attached reference sheet: short wavy dark hair, a pale, gentle face, a long-sleeved black dress with a soft knitted texture, a white rounded collar, white cuffs, a narrow belt at the waist, a knee-length A-line skirt, dark patterned stockings and black Mary Jane shoes. A thin black ribbon with a small round brass bell is tied around her left wrist.
+
+Everything on this sheet is seen from the side, facing right, exactly like the first standing pose on the reference sheet, and everything is drawn at ONE shared scale.
+
+Left side of the sheet: her complete standing figure, side view facing right, arms relaxed at her sides, about 85% of the sheet's height. This figure is the scale reference: every separate part on the right must be exactly the size it is in this figure.
+
+Right side of the sheet: separate parts, each with at least 40 px of empty space around it, none touching:
+Row 1: three heads in profile facing right, each with hair, ear and a short neck that ends at the collar line: (a) calm, eyes open; (b) eyes closed, peaceful; (c) startled, eyes wide.
+Row 2: (d) the bodice in profile, from the base of the neck to the bottom of the belt: the white collar, the gentle curve of the chest, the narrow waist and the belt, with no arms and no skirt; (e) the skirt in profile, hanging straight, from the waistband to the hem just below the knee; (f) the same skirt flaring out wide, as if caught mid-twirl.
+Row 3: (g) two upper arms in black sleeves, slightly puffed at the shoulder, shoulder at the top, elbow at the bottom; (h) two forearms in black sleeves ending in a white cuff, one of them with the black ribbon and the small moon-yellow (#F2C14E) bell at the wrist; (i) four hands: two relaxed and hanging down, one reaching forward with fingers spread, one curved as if playing piano keys.
+Row 4: (j) two thighs and (k) two shins in dark patterned stockings, slim and straight; (l) two black Mary Jane shoes in side view, toes pointing right.
+
+Part-sheet rules: draw limbs straight and vertical, with the joint that attaches to the body at the top, and rounded, slightly overlong ends at each joint so the pieces can rotate without gaps. Keep the proportions of the reference figure: a slim young woman about seven heads tall, with long legs and small feet.
+
+
+
+CRITICAL COMMON-SCALE LAYOUT: One complete standing reference on the far left, approximately 870 pixels tall, and exactly TWENTY detached parts on the right. Every detached part must match the corresponding area of that standing figure at 1:1 scale, as though cut directly from an identical duplicate of her. Do NOT enlarge heads, torso, hands or shoes for display. Do NOT shrink the full reference woman. Three detached head variants must be the SAME pixel size as her head. The two skirts share exactly the same waist size and cloth length; only the flared pose changes shape. All figures and pieces are true 90-degree RIGHT-facing side profiles. The bodice shows one side of the collar and a chest contour projecting RIGHT, a single visible shoulder socket, narrow side-view waist and belt. Absolutely no front-facing neckline, no symmetrical front-view torso, no three-quarter view. Both shoes point RIGHT. Both skirts are SIDE views, not symmetrical front views.
+
+Suggested layout without drawing any grid: reserve x=40..340 for the whole woman, with her hair near y=75 and feet near y=945. Detached parts fill x=420..1490. Four rows: heads at top; bodice and two skirts below; eight arm/hand pieces below; six leg/shoe pieces at bottom. Leave at least 40px clear gaps around each piece and enough height for each piece at its true reference scale. It is okay to leave extra empty space beside small pieces. No part may touch any other. No hands attached to detached forearms, no arms attached to detached bodice, no feet attached to detached shins, no legs attached to skirts. Rounded slightly extended joint ends. Exactly one assembled standing figure plus 20 separate cutouts, no extra portraits or decorative elements.
+
+Preserve the pretty feminine face, short dark wavy hair and dress design. Real PNG alpha transparency: alpha=0 in all empty space outside the drawn cutout silhouettes. Paper texture inside drawn shapes only. No background paper, haze, cast shadow, grid, words, labels, numerals, frame or visible guide marks. Only the small wrist bell is yellow.
+
+REFINEMENT PROMPT
+Edit this CODA animation parts sheet to correct its inconsistent scale. Preserve its exact pretty young woman, charcoal-and-ink texture, right-facing profile views, black dress, white collar/cuffs, patterned stockings, Mary Jane shoes, wrist bell, transparent background, and all twenty detached parts. Preserve the excellent RIGHT-facing SIDE-VIEW bodice. Do not change the character's face or costume. Canvas stays1536x1024.
+
+Most important: one shared scale. Make the standing figure on the LEFT approximately870px tall, from hair near y=75 to feet near y=945, with slender natural proportions about SEVEN heads tall. Every detached piece on the right must be a one-to-one duplicate of the size of that same body part in the standing woman. They must be usable for assembling another figure of exactly the same height and proportions. In the current input the separate standing skirt is too short, some arms are too thick and long, and the lower legs are too short compared with the standing figure. Correct this rather than simply preserving the old part sizes.
+
+Use a compact four-row arrangement on the right with at least40px clear transparent gaps. Suggested vertical layout: top row y=30..170 for three head/neck cutouts; second row y=210..485 for side-view bodice and the two skirt poses; third row y=525..675 for the two upper arms, two forearms and four hands; bottom row y=715..990 for two thighs, two shins and two shoes. Use the same proportional dimensions in the full figure. Do not enlarge small pieces to fill empty space. A head including hair and short neck should be around140px tall; bodice neck-to-belt about190px; both skirts belt-to-knee about275px; upper arms around145px; forearms around125px; relaxed hands around80px; thighs around250px; shins around240px; shoes about120px long. These are consistent assembly dimensions, not labels to draw. The flared skirt's cloth length remains equal to the straight skirt's length.
+
+Exactly one whole standing woman plus20 independent cutouts:3 heads (calm/open eyes, peaceful/closed eyes, startled/wide eyes);1 side-profile bodice without arms or skirt;1 straight hanging SIDE-view skirt;1 flared SIDE-view skirt;2 upper arms without forearms;2 forearms with white cuffs and rounded wrist connection stubs but NO hands, only one has her left-wrist ribbon and small yellow bell;4 detached hands;2 thighs;2 shins;2 detached right-pointing Mary Jane shoes. No touching cutouts. Rounded extended joints. The detached heads end at the base of the neck WITHOUT white collars; the white collar is solely part of the bodice. Side profiles throughout. No extra assembled figures, text, labels, grid, numbers or guide marks. Only the little bells on the full figure and the matching detached forearm are yellow. True alpha=0 background between and around cutouts; no paper or haze outside drawn shapes.
+
+FINAL SCALE-ADJUSTMENT PROMPT
+Precise size correction to this transparent CODA character parts sheet. Keep exactly the same artwork, female character, RIGHT-facing side profile poses, dress, charcoal texture, arrangement and 20 separate cutouts. Only change the sizes and positions specified below. This is a production rig sheet, so every loose piece must fit the assembled woman at one shared pixel scale.
+
+1. Make the complete standing woman on the left 10 percent smaller, uniformly, keeping her centered in the left column. Her whole height should become about860px rather than950px.
+2. Make each of the three detached heads 10 percent smaller.
+3. Make the detached bodice 20 percent smaller.
+4. Make both separate skirts 8 percent taller, keeping their current widths and the exact same waist size as each other. Their final belt-to-hem length should be about300px, matching the dress on the now860px-tall woman.
+5. Make the two detached upper arms 30 percent shorter and 20 percent narrower. Final height about128px each.
+6. Make the two detached forearms 34 percent shorter and20 percent narrower. Final height about117px each, with white cuffs and one small wrist bell. No hands attached.
+7. Make ALL FOUR detached hands HALF their current size in BOTH width and height. They are currently much larger than the standing woman's hand. Final relaxed-hand height about60px, not120px. Reaching hand similarly around64px long, not128px.
+8. Make both detached thighs12 percent longer, preserving their widths: final height about270px.
+9. Make both detached shins18 percent longer, preserving their widths: final height about265px.
+10. Make both detached Mary Jane shoes10 percent smaller. Toes still point RIGHT.
+
+Reposition parts to preserve at least40px of empty space between all cutouts and to keep everything inside the canvas. Suggested bands: heads y=20..171; bodice and skirts y=211..513; arms and hands y=553..681; legs and shoes y=721..991. Keep large empty space around the small hands instead of enlarging them to fill the row. The result should look like detached pieces cut from a duplicate of the complete standing woman, with no part enlarged for display. Do not add any new drawings. No labels, numbers, arrows, text, diagrams or guide marks. Keep transparent alpha=0 background. No backdrop, shadows or paper outside silhouettes. Preserve 1536x1024 landscape size and every existing style detail.
+

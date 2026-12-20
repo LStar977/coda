@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Coda calibration</title>
+<style>html,body{margin:0;background:#eae3d2}canvas{display:block}</style></head>
+<body><canvas id="c" width="1140" height="980"></canvas>
+<script type="module">
+// Lines the girl's rig up against the standing figure drawn on her parts sheet (pianist_parts_v2.png).
+// Left: the drawing. Middle: the rig with the drawing laid over it at half strength. Right: the rig.
+// In the console: RIG.piece.upper2A.s[1] = 1.4; redraw();   pose('run', 1.6); redraw();
+// window.poses = [['run', 0], ['jump'], ...]; redraw();   (a grid of poses)
+import { loadArt, ART } from '../src/art.js';
+import { drawGirl, RIG } from '../src/girl.js';
+await loadArt();
+const ctx = document.getElementById('c').getContext('2d');
+const Z = 9;                           // view zoom
+const HIP = [163, 465], SOLE = 958.7;  // her near hip joint and the soles of her shoes on the sheet
+let P = { x: 0, y: 0, vx: 0, vy: 0, face: 1, grounded: true, state: 'normal', runPh: 0, squash: 0, lean: 0, coat: { a: 0 }, sustaining: false, blink: 0, anim: 1, pose: null, flare: undefined };
+window.RIG = RIG;
+window.pose = (name, ph = 0) => {
+  P = { ...P, vx: 0, vy: 0, grounded: true, state: 'normal', pose: null, runPh: ph, lean: 0, coat: { a: 0 }, sustaining: false, playing: false };
+  if (name === 'run') Object.assign(P, { vx: 290, lean: 0.1, coat: { a: 0.55 } });
+  if (name === 'walk') Object.assign(P, { vx: 42 });
+  if (name === 'jump') Object.assign(P, { grounded: false, vy: -500 });
+  if (name === 'sit') Object.assign(P, { pose: 'sit', playing: true });
+  if (name === 'sustain') Object.assign(P, { grounded: false, vy: 90, sustaining: true, coat: { a: 1.2 } });
+  if (name === 'dash') Object.assign(P, { grounded: false, state: 'dash', lean: 0.38, coat: { a: 1.4 } });
+  if (name === 'fall') Object.assign(P, { grounded: false, vy: 500, coat: { a: 0.5 } });
+  if (name === 'rail') Object.assign(P, { state: 'rail', lean: 0.1, coat: { a: 0.9 } });
+};
+const ground = 900;
+function drawRef(cx, alpha) {
+  const p = ART.part.ref2, K = RIG.K, s = Z * K;
+  ctx.save(); ctx.globalAlpha = alpha;
+  ctx.drawImage(p.c, cx + (RIG.legX + (79 - p.pad - HIP[0]) * K) * Z, ground + (67 - p.pad - SOLE) * s, p.w * s, p.h * s);
+  ctx.restore();
+}
+function drawRig(cx) { ctx.save(); ctx.translate(cx, ground); ctx.scale(Z, Z); drawGirl(ctx, P); ctx.restore(); }
+window.redraw = () => {
+  ctx.fillStyle = '#eae3d2'; ctx.fillRect(0, 0, 1140, 980);
+  ctx.strokeStyle = 'rgba(0,0,0,0.25)';
+  for (let y = ground; y > 0; y -= 10 * Z) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(1140, y); ctx.stroke(); }
+  drawRef(190, 1);
+  if (window.poses) { ctx.fillStyle = '#eae3d2'; ctx.fillRect(0, 0, 1140, 980); poses.forEach(([n, ph], i) => { pose(n, ph); ctx.save(); ctx.translate(120 + (i % 4) * 280, 430 + Math.floor(i / 4) * 470); ctx.scale(5, 5); drawGirl(ctx, P); ctx.restore(); }); return; }
+  drawRig(570); drawRef(570, 0.45);
+  drawRig(950);
+};
+// for trying variants side by side: clear(); pose('sit'); drawAt(200, 500); ...
+window.clear = () => { ctx.fillStyle = '#eae3d2'; ctx.fillRect(0, 0, 1140, 980); };
+window.setP = (o) => Object.assign(P, o);   // e.g. setP({ flare: 0.5, face: -1 })
+window.drawAt = (x, y, z = 5) => { ctx.save(); ctx.translate(x, y); ctx.scale(z, z); drawGirl(ctx, P); ctx.restore(); };
+redraw();
+document.title = 'ready';
+</script></body></html>
